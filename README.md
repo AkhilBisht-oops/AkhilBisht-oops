@@ -2,9 +2,9 @@
 
 <img src="./banner.png" alt="Akhil!" width="100%"/>
 
-<img src="./badges/stars.svg" />
-<img src="./badges/forks.svg" />
-<img src="./badges/followers.svg" />
+<img src="./stars.svg" />
+<img src="./forks.svg" />
+<img src="./followers.svg" />
 
 </div>
 
@@ -39,9 +39,9 @@ Currently an AI-ML intern at <b>WESEE</b>, 3★ on CodeChef, and Global Rank 124
 
 ### Top Projects (built to avoid manual labor)
 
-<a href="https://github.com/AkhilBisht-oops?tab=repositories"><img src="./badges/project1.svg" /></a> A sharded INR wallet with a double-entry ledger, because money should never vanish.<br/>
-<a href="https://github.com/AkhilBisht-oops?tab=repositories"><img src="./badges/project2.svg" /></a> Real-time trading engine for 1,000 clients, with zero real money at risk.<br/>
-<a href="https://github.com/AkhilBisht-oops?tab=repositories"><img src="./badges/project3.svg" /></a> YOLO + Detectron2 + SAM pipeline that finds planes and names the airline (95.5% mAP@0.5).
+<a href="https://github.com/AkhilBisht-oops?tab=repositories"><img src="./project1.svg" /></a> A sharded INR wallet with a double-entry ledger, because money should never vanish.<br/>
+<a href="https://github.com/AkhilBisht-oops?tab=repositories"><img src="./project2.svg" /></a> Real-time trading engine for 1,000 clients, with zero real money at risk.<br/>
+<a href="https://github.com/AkhilBisht-oops?tab=repositories"><img src="./project3.svg" /></a> YOLO + Detectron2 + SAM pipeline that finds planes and names the airline (95.5% mAP@0.5).
 
 </td>
 <td width="30%" align="center">
@@ -53,10 +53,10 @@ Currently an AI-ML intern at <b>WESEE</b>, 3★ on CodeChef, and Global Rank 124
 <h2 align="center">Connect</h2>
 
 <p align="center">
-  <a href="https://github.com/AkhilBisht-oops"><img src="./badges/github.svg" /></a>
-  <a href="https://www.linkedin.com/in/akhil-bisht-834777188/"><img src="./badges/linkedin.svg" /></a>
-  <a href="mailto:bishtakhil303@gmail.com"><img src="./badges/gmail.svg" /></a>
-  <a href="./Akhil_Bisht_Resume.pdf"><img src="./badges/resume.svg" /></a>
+  <a href="https://github.com/AkhilBisht-oops"><img src="./github.svg" /></a>
+  <a href="https://www.linkedin.com/in/akhil-bisht-834777188/"><img src="./linkedin.svg" /></a>
+  <a href="mailto:bishtakhil303@gmail.com"><img src="./gmail.svg" /></a>
+  <a href="./Akhil_Bisht_Resume.pdf"><img src="./resume.svg" /></a>
 </p>
 
 > Code is never finished. It only becomes slightly less terrible over time.
@@ -67,5 +67,5 @@ Currently an AI-ML intern at <b>WESEE</b>, 3★ on CodeChef, and Global Rank 124
 <h2 align="center">Contribution</h2>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AkhilBisht-oops&bg_color=0d1117&color=ffffff&line=ffffff&point=ffffff&area=true&area_color=ffffff&hide_border=true&custom_title=Akhil%27s%20Contribution%20Graph" width="95%"/>
+  <img src="https://ghchart.rshah.org/ffffff/AkhilBisht-oops" alt="Akhil's Contribution Graph" width="95%"/>
 </p>
