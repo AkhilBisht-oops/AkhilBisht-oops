@@ -24,7 +24,7 @@
 <p align="justify">
 I'm an Information Technology undergrad at GGSIPU, Delhi, who likes backends that don't fall over and models that actually ship.
 By day, I shard databases and argue with load balancers. By night, I solve DSA problems (700+ and counting) and train models to spot aircraft.
-Currently an AI-ML intern at <b>WESEE</b>, 3★ on CodeChef, and Global Rank 124 in Starters 225 (still not over it).
+Previously an AI-ML intern at <b>WESEE</b>, 3★ on CodeChef, and Global Rank 124 in Starters 225 (still not over it).
 </p>
 
 </td>
@@ -65,7 +65,7 @@ Currently an AI-ML intern at <b>WESEE</b>, 3★ on CodeChef, and Global Rank 124
 > Someday I will return to this codebase, look at the spaghetti I've written, and wonder who let me anywhere near a keyboard.
 
 <h2 align="center">Contribution</h2>
-
+ 
 <p align="center">
-  <img src="https://ghchart.rshah.org/ffffff/AkhilBisht-oops" alt="Akhil's Contribution Graph" width="95%"/>
+  <img src="./contribution-graph.svg" alt="Akhil's Contribution Graph" width="95%"/>
 </p>
