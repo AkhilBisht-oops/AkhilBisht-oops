@@ -2,8 +2,6 @@
 
 <img src="./banner.png" alt="Akhil!" width="100%"/>
 
-<img src="https://img.shields.io/github/stars/AkhilBisht-oops/REPO-NAME?label=STARS&style=for-the-badge&labelColor=0b0d12&color=0b0d12&logo=github" />
-<img src="https://img.shields.io/github/forks/AkhilBisht-oops/REPO-NAME?label=FORKS&style=for-the-badge&labelColor=0b0d12&color=0b0d12&logo=github" />
 <img src="https://img.shields.io/github/followers/AkhilBisht-oops?label=FOLLOWERS&style=for-the-badge&labelColor=0b0d12&color=0b0d12&logo=github" />
 
 </div>
