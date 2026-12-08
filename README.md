@@ -37,9 +37,26 @@ Previously an AI-ML intern at <b>WESEE</b>, 3★ on CodeChef, and Global Rank 12
 
 ### Top Projects (built to avoid manual labor)
 
-<a href="https://github.com/AkhilBisht-oops/Distributed-wallet-ledger-System-"><img src="./project1.svg" /></a> A sharded INR wallet with a double-entry ledger, because money should never vanish.<br/>
-<a href="https://github.com/AkhilBisht-oops/Crypto-Trade-Simulator"><img src="./project2.svg" /></a> Real-time trading engine for 1,000 clients, with zero real money at risk.<br/>
-<a href="https://github.com/AkhilBisht-oops/Aircraft-Detection-Analysis-"><img src="./project3.svg" /></a> YOLO + Detectron2 + SAM pipeline that finds planes and names the airline (95.5% mAP@0.5).
+<table width="100%" border="0" cellpadding="6">
+<tr>
+<td width="36%" align="left" valign="middle">
+  <a href="https://github.com/AkhilBisht-oops/Distributed-wallet-ledger-System-"><img src="./project1.svg" alt="Wallet Ledger" /></a>
+</td>
+<td width="64%" align="left" valign="middle">A sharded INR wallet with a double-entry ledger, because money should never vanish.</td>
+</tr>
+<tr>
+<td width="36%" align="left" valign="middle">
+  <a href="https://github.com/AkhilBisht-oops/Crypto-Trade-Simulator"><img src="./project2.svg" alt="Crypto Sim" /></a>
+</td>
+<td width="64%" align="left" valign="middle">Real-time trading engine for 1,000 clients, with zero real money at risk.</td>
+</tr>
+<tr>
+<td width="36%" align="left" valign="middle">
+  <a href="https://github.com/AkhilBisht-oops/Aircraft-Detection-Analysis-"><img src="./project3.svg" alt="Aircraft AI" /></a>
+</td>
+<td width="64%" align="left" valign="middle">YOLO + Detectron2 + SAM pipeline that finds planes and names the airline (95.5% mAP@0.5).</td>
+</tr>
+</table>
 
 </td>
 <td width="30%" align="center">
