@@ -57,6 +57,12 @@ Previously an AI-ML intern at <b>WESEE</b>, 3★ on CodeChef, and Global Rank 12
   <a href="./Akhil.pdf"><img src="./resume.svg" /></a>
 </p>
 
+<p align="center">
+  <a href="https://leetcode.com/u/AkhilBisht/"><img src="https://img.shields.io/badge/LeetCode-0b0d12?style=for-the-badge&logo=leetcode&logoColor=e6edf3" alt="LeetCode" /></a>
+  <a href="https://www.codechef.com/users/akhilbeast"><img src="https://img.shields.io/badge/CodeChef-0b0d12?style=for-the-badge&logo=codechef&logoColor=e6edf3" alt="CodeChef" /></a>
+  <a href="https://codeforces.com/profile/akhil_bisht"><img src="https://img.shields.io/badge/Codeforces-0b0d12?style=for-the-badge&logo=codeforces&logoColor=e6edf3" alt="Codeforces" /></a>
+</p>
+
 > Code is never finished. It only becomes slightly less terrible over time.
 
 > Every commit I make is essentially just a small, desperate apology to my future self.
