@@ -4,7 +4,7 @@
 
 <img src="./stars.svg" />
 <img src="./forks.svg" />
-<img src="./followers.svg" />
+<img src="https://img.shields.io/github/followers/AkhilBisht-oops?label=FOLLOWERS&style=for-the-badge&labelColor=0b0d12&color=0b0d12&logo=github" />
 
 </div>
 
