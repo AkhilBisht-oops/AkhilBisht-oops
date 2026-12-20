@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="104" height="36" viewBox="0 0 104 36">
 <title>Résumé</title>
-<rect x=".5" y=".5" width="103" height="35" rx="9" fill="#0a192c" stroke="#315276"/>
-<g fill="none" stroke="#c1ff62" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" transform="translate(11 9) scale(.75)"><path d="M4 2h10l5 5v15H4ZM14 2v6h5M8 12h7m-7 4h5"/></g>
-<text x="36" y="23" fill="#edf7ff" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="bold">Résumé</text>
+<rect x=".5" y=".5" width="103" height="35" rx="3" fill="#21184e" stroke="#845799"/>
+<g fill="none" stroke="#ffad92" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" transform="translate(11 9) scale(.75)"><path d="M4 2h10l5 5v15H4ZM14 2v6h5M8 12h7m-7 4h5"/></g>
+<text x="36" y="23" fill="#fff1ce" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="bold">Résumé</text>
 </svg>

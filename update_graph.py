@@ -38,7 +38,7 @@ def render(points):
     dots, days = [], []
     for (date, count), (x, y) in zip(points, positions):
         dots.append(
-            f'<circle cx="{x}" cy="{y}" r="4.5" fill="#c1ff62" stroke="#101c29" stroke-width="1.5">'
+            f'<circle cx="{x}" cy="{y}" r="4.5" fill="#ffad92" stroke="#101c29" stroke-width="1.5">'
             f'<title>{date.isoformat()} · {count}</title></circle>'
         )
         days.append(f'<text x="{x}" y="136" text-anchor="middle">{date.day}</text>')
@@ -46,21 +46,21 @@ def render(points):
 <title>{total} GitHub {label} from {start} to {end}</title>
 <defs>
   <linearGradient id="fade" x2="0" y2="1">
-    <stop stop-color="#72cbff" stop-opacity=".55"/>
-    <stop offset="1" stop-color="#278af5" stop-opacity=".08"/>
+    <stop stop-color="#ff95ca" stop-opacity=".55"/>
+    <stop offset="1" stop-color="#7958c9" stop-opacity=".08"/>
   </linearGradient>
 </defs>
-<rect width="900" height="156" rx="16" fill="#070e19"/>
+<rect width="900" height="156" rx="4" fill="#171137"/>
 <g font-family="Arial,Helvetica,sans-serif">
-  <text x="32" y="40" fill="#c1ff62" font-size="15" font-weight="bold" letter-spacing="2.5">GITHUB ACTIVITY</text>
+  <text x="32" y="40" fill="#ffad92" font-size="15" font-weight="bold" letter-spacing="2.5">GITHUB ACTIVITY</text>
   <text x="32" y="84" fill="#f5f9ff" font-size="24" font-weight="bold">{total} {label}</text>
-  <text x="32" y="120" fill="#b9d6f4" font-size="18">{start} – {end}</text>
+  <text x="32" y="120" fill="#e8c6ff" font-size="18">{start} – {end}</text>
 </g>
-<path d="M251 26V130 M292 30H864 M292 69.5H864 M292 109H864" fill="none" stroke="#243955"/>
+<path d="M251 26V130 M292 30H864 M292 69.5H864 M292 109H864" fill="none" stroke="#493263"/>
 <polygon points="292,109 {line} 864,109" fill="url(#fade)"/>
-<polyline points="{line}" fill="none" stroke="#78cfff" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="{line}" fill="none" stroke="#f48fca" stroke-width="3" stroke-linejoin="round"/>
 {"".join(dots)}
-<g fill="#b9d6f4" font-family="Consolas,monospace" font-size="14">{"".join(days)}</g>
+<g fill="#e8c6ff" font-family="Consolas,monospace" font-size="14">{"".join(days)}</g>
 </svg>
 '''
 

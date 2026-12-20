@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/flight.svg" alt="Akhil Bisht · Backend systems and computer vision · Delhi, India" width="100%">
+  <img src="./assets/midnight.svg" alt="Akhil Bisht · Backend systems and computer vision" width="100%">
 </p>
 
 <p align="center">
@@ -8,19 +8,19 @@
   <a href="mailto:bishtakhil303@gmail.com"><img src="./assets/email.svg" alt="Email Akhil"></a>
 </p>
 
-I study IT at **GGSIPU** (class of 2027) and build backend services in TypeScript. During my **AI/ML internship at WESEE**, I trained an aircraft detector that reached **95.5% mAP@0.5**.
+I’m Akhil, a backend developer in Delhi studying IT at **GGSIPU** (class of 2027). During my **AI/ML internship at WESEE**, I trained an aircraft detector that reached **95.5% mAP@0.5**.
 
 ## Selected projects
 
-<a href="https://github.com/AkhilBisht-oops/Distributed-wallet-ledger-System-"><img align="right" width="19%" src="./assets/ledger.svg" alt="Wallet ledger repository"></a>
+<a href="https://github.com/AkhilBisht-oops/Distributed-wallet-ledger-System-"><img align="right" width="16%" src="./assets/ledger.svg" alt="Wallet ledger repository"></a>
 
 ### [Distributed wallet & ledger](https://github.com/AkhilBisht-oops/Distributed-wallet-ledger-System-)
 
-I built a double-entry ledger across two PostgreSQL shards. If a worker crashes after crediting a wallet, it can retry without paying twice. A [load test](https://github.com/AkhilBisht-oops/Distributed-wallet-ledger-System-#benchmark-results) ended with **zero balance mismatches across 93 wallets**.
+I built a TypeScript double-entry ledger across two PostgreSQL shards. If a worker crashes after crediting a wallet, it can retry without paying twice. A [load test](https://github.com/AkhilBisht-oops/Distributed-wallet-ledger-System-#benchmark-results) ended with **zero balance mismatches across 93 wallets**.
 
 [Transfer coordinator](https://github.com/AkhilBisht-oops/Distributed-wallet-ledger-System-/blob/main/src/services/saga-coordinator.ts) · [Crash recovery tests](https://github.com/AkhilBisht-oops/Distributed-wallet-ledger-System-/blob/main/tests/saga.test.ts)
 
-<a href="https://github.com/AkhilBisht-oops/Aircraft-Detection-Analysis-"><img align="right" width="19%" src="./assets/vision.svg" alt="Aircraft detection repository"></a>
+<a href="https://github.com/AkhilBisht-oops/Aircraft-Detection-Analysis-"><img align="right" width="16%" src="./assets/vision.svg" alt="Aircraft detection repository"></a>
 
 ### [Aircraft vision pipeline](https://github.com/AkhilBisht-oops/Aircraft-Detection-Analysis-)
 
@@ -28,7 +28,7 @@ My Python API uses YOLO to detect aircraft and SAM to isolate them before predic
 
 [Inference pipeline](https://github.com/AkhilBisht-oops/Aircraft-Detection-Analysis-/blob/main/backend/app/ml/pipeline.py) · [Performance breakdown](https://github.com/AkhilBisht-oops/Aircraft-Detection-Analysis-/blob/main/TEST_RESULTS.md)
 
-<a href="https://github.com/AkhilBisht-oops/Crypto-Trade-Simulator"><img align="right" width="19%" src="./assets/trading.svg" alt="Trading simulator repository"></a>
+<a href="https://github.com/AkhilBisht-oops/Crypto-Trade-Simulator"><img align="right" width="16%" src="./assets/trading.svg" alt="Trading simulator repository"></a>
 
 ### [Real-time trading simulator](https://github.com/AkhilBisht-oops/Crypto-Trade-Simulator)
 
