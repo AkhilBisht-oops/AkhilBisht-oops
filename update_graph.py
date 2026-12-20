@@ -1,7 +1,9 @@
-"""Render the last 14 days of public GitHub activity as a profile SVG."""
+"""Draws the dark 'Contribution Graph' (smooth white line + soft area) from your real GitHub activity
+and saves it as contribution-graph.svg. Runs inside GitHub Actions; no extra libraries needed."""
 import datetime as dt, json, os, sys, urllib.request
 
 USER = "AkhilBisht-oops"
+TITLE = "Akhil's Contribution Graph"
 DAYS = 14                       # how many recent days to plot
 OUT = "contribution-graph.svg"
 
@@ -24,54 +26,56 @@ def fetch_counts():
         for d in w["contributionDays"]:
             per[d["date"]] = d["contributionCount"]
     days = [start + dt.timedelta(days=i) for i in range(DAYS)]
-    return [(d, per.get(d.isoformat(), 0)) for d in days]
+    return [(d.day, per.get(d.isoformat(), 0)) for d in days]
+
+
+def nice_ticks(m):
+    top = max(m, 4)
+    step = 1
+    for s in (1, 2, 5, 10, 20, 50, 100, 200, 500):
+        if top / s <= 7:
+            step = s
+            break
+    n = -(-top // step)
+    return step, n * step
 
 
 def render(points):
-    """Draw a two-week summary. Each point is a (date, contribution count) pair."""
-    total = sum(count for _, count in points)
-    peak = max(1, max(count for _, count in points))
-    start, end = (d.strftime("%b %d").replace(" 0", " ") for d in (points[0][0], points[-1][0]))
-    label = "contribution" if total == 1 else "contributions"
-    positions = [(292 + 44 * i, round(109 - 79 * n / peak, 1)) for i, (_, n) in enumerate(points)]
-    line = " ".join(f"{x},{y}" for x, y in positions)
-    dots, days = [], []
-    for (date, count), (x, y) in zip(points, positions):
-        dots.append(
-            f'<circle cx="{x}" cy="{y}" r="4.5" fill="#ffad92" stroke="#101c29" stroke-width="1.5">'
-            f'<title>{date.isoformat()} · {count}</title></circle>'
-        )
-        days.append(f'<text x="{x}" y="136" text-anchor="middle">{date.day}</text>')
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="900" height="156" viewBox="0 0 900 156" role="img">
-<title>{total} GitHub {label} from {start} to {end}</title>
-<defs>
-  <linearGradient id="fade" x2="0" y2="1">
-    <stop stop-color="#ff95ca" stop-opacity=".55"/>
-    <stop offset="1" stop-color="#7958c9" stop-opacity=".08"/>
-  </linearGradient>
-</defs>
-<rect width="900" height="156" rx="4" fill="#171137"/>
-<g font-family="Arial,Helvetica,sans-serif">
-  <text x="32" y="40" fill="#ffad92" font-size="15" font-weight="bold" letter-spacing="2.5">GITHUB ACTIVITY</text>
-  <text x="32" y="84" fill="#f5f9ff" font-size="24" font-weight="bold">{total} {label}</text>
-  <text x="32" y="120" fill="#e8c6ff" font-size="18">{start} – {end}</text>
-</g>
-<path d="M251 26V130 M292 30H864 M292 69.5H864 M292 109H864" fill="none" stroke="#493263"/>
-<polygon points="292,109 {line} 864,109" fill="url(#fade)"/>
-<polyline points="{line}" fill="none" stroke="#f48fca" stroke-width="3" stroke-linejoin="round"/>
-{"".join(dots)}
-<g fill="#e8c6ff" font-family="Consolas,monospace" font-size="14">{"".join(days)}</g>
-</svg>
-'''
+    W, H = 900, 420
+    L, R, T, B = 80, 40, 80, 70
+    pw, ph = W - L - R, H - T - B
+    step, ymax = nice_ticks(max(c for _, c in points))
+    xs = [L + pw * i / (len(points) - 1) for i in range(len(points))]
+    ys = [T + ph - ph * c / ymax for _, c in points]
+    path = f"M{xs[0]:.1f},{ys[0]:.1f}"
+    for i in range(1, len(xs)):
+        mx = (xs[i - 1] + xs[i]) / 2
+        path += f" C{mx:.1f},{ys[i-1]:.1f} {mx:.1f},{ys[i]:.1f} {xs[i]:.1f},{ys[i]:.1f}"
+    area = path + f" L{xs[-1]:.1f},{T+ph} L{xs[0]:.1f},{T+ph} Z"
+    grid = ""
+    for v in range(0, ymax + 1, step):
+        y = T + ph - ph * v / ymax
+        grid += f'<line x1="{L}" x2="{L+pw}" y1="{y:.1f}" y2="{y:.1f}" stroke="#ffffff" stroke-opacity=".08"/>'
+        grid += f'<text x="{L-12}" y="{y+4:.1f}" text-anchor="end" class="t">{v}</text>'
+    xl = "".join(f'<text x="{x:.1f}" y="{T+ph+24}" text-anchor="middle" class="t">{d}</text>'
+                 for x, (d, _) in zip(xs, points))
+    dots = "".join(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="4" fill="#ffffff"/>' for x, y in zip(xs, ys))
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}">
+<style>text{{font-family:'Segoe UI',Arial,sans-serif;fill:#ffffff}}.t{{font-size:12px;fill:#c9d1d9}}</style>
+<rect width="{W}" height="{H}" rx="6" fill="#0d1117"/>
+<text x="{W/2}" y="38" text-anchor="middle" style="font-size:15px;font-weight:700">{TITLE}</text>
+{grid}
+<path d="{area}" fill="#ffffff" fill-opacity=".14"/>
+<path d="{path}" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+{dots}
+{xl}
+<text x="{W/2}" y="{H-14}" text-anchor="middle" class="t" style="font-size:12px;font-weight:700">Days</text>
+<text transform="translate(22,{T+ph/2}) rotate(-90)" text-anchor="middle" class="t" style="font-size:12px;font-weight:700">Contributions</text>
+</svg>'''
 
 
 if __name__ == "__main__":
-    if "--sample" in sys.argv:
-        start = dt.date(2026, 11, 24)
-        pts = [(start + dt.timedelta(days=i), n) for i, n in enumerate(
-            [13, 6, 3, 1, 1, 2, 3, 1, 1, 1, 1, 16, 4, 2])]
-    else:
-        pts = fetch_counts()
-    with open(OUT, "w", encoding="utf-8") as svg:
-        svg.write(render(pts))
+    pts = fetch_counts() if "--sample" not in sys.argv else [(d, c) for d, c in zip(
+        [24, 25, 26, 27, 28, 29, 30, 1, 2, 3, 4, 5, 6, 7], [13, 6, 3, 1, 1, 2, 3, 1, 1, 1, 1, 16, 4, 2])]
+    open(OUT, "w", encoding="utf-8").write(render(pts))
     print("Wrote", OUT, pts)
