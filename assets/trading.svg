@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="220" height="172" viewBox="0 0 220 172" role="img">
+<title>Market prices streamed to a live chart</title>
+<style>
+@media (prefers-reduced-motion:no-preference){
+ .route{animation:stream 6s linear infinite}
+ .beacon{animation:pulse 3.5s ease-in-out infinite}
+ @keyframes stream{to{stroke-dashoffset:-200}}
+ @keyframes pulse{0%,100%{opacity:.18}50%{opacity:.55}}
+}
+</style>
+<defs>
+<linearGradient id="ice" x2="0.2" y2="1"><stop stop-color="#e2f8ff"/><stop offset="1" stop-color="#59b1ff"/></linearGradient>
+<linearGradient id="metal" x2="0.25" y2="1"><stop stop-color="#5cbbff"/><stop offset="1" stop-color="#2254bc"/></linearGradient>
+<radialGradient id="aura"><stop stop-color="#b8ff5b" stop-opacity=".54"/><stop offset="1" stop-color="#afff54" stop-opacity="0"/></radialGradient>
+<radialGradient id="sky"><stop stop-color="#1069b9"/><stop offset=".6" stop-color="#0b3562"/><stop offset="1" stop-color="#071020" stop-opacity="0"/></radialGradient>
+</defs>
+<defs>
+<linearGradient id="base" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#0b203c"/><stop offset="1" stop-color="#050d1b"/></linearGradient>
+<clipPath id="tile"><rect width="220" height="172" rx="20"/></clipPath>
+<pattern id="lines" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" stroke="#94cfff" fill="none" stroke-opacity=".16"/></pattern></defs>
+<g clip-path="url(#tile)"><rect width="220" height="172" fill="url(#base)"/>
+<ellipse cx="112" cy="90" rx="133" ry="101" fill="url(#sky)" opacity=".55"/>
+<rect width="220" height="172" fill="url(#lines)"/><path d="M25 93V138" fill="none" stroke="#c1ff62" stroke-width="2" /><rect x="19.5" y="103" width="11" height="22" rx="2" fill="#c1ff62"/><path d="M44 81V120" fill="none" stroke="#c1ff62" stroke-width="2" /><rect x="38.5" y="94" width="11" height="12" rx="2" fill="#c1ff62"/><path d="M63 86V122" fill="none" stroke="#70cbff" stroke-width="2" /><rect x="57.5" y="97" width="11" height="18" rx="2" fill="url(#ice)"/><path d="M82 77V132" fill="none" stroke="#c1ff62" stroke-width="2" /><rect x="76.5" y="85" width="11" height="30" rx="2" fill="#c1ff62"/><path d="M101 47V99" fill="none" stroke="#c1ff62" stroke-width="2" /><rect x="95.5" y="59" width="11" height="30" rx="2" fill="#c1ff62"/><path d="M120 43V96" fill="none" stroke="#70cbff" stroke-width="2" /><rect x="114.5" y="63" width="11" height="15" rx="2" fill="url(#ice)"/><path d="M139 73V114" fill="none" stroke="#70cbff" stroke-width="2" /><rect x="133.5" y="79" width="11" height="17" rx="2" fill="url(#ice)"/><path d="M158 66V107" fill="none" stroke="#c1ff62" stroke-width="2" /><rect x="152.5" y="73" width="11" height="23" rx="2" fill="#c1ff62"/><path d="M177 44V93" fill="none" stroke="#c1ff62" stroke-width="2" /><rect x="171.5" y="57" width="11" height="19" rx="2" fill="#c1ff62"/><path d="M196 22V77" fill="none" stroke="#c1ff62" stroke-width="2" /><rect x="190.5" y="36" width="11" height="20" rx="2" fill="#c1ff62"/><path d="M-4 133Q38 131 65 112T113 93T166 80T224 34" fill="none" stroke="#11223c" stroke-width="6" opacity=".76"/><path d="M-4 133Q38 131 65 112T113 93T166 80T224 34" fill="none" stroke="#70cbff" stroke-width="3" opacity=".68"/><path d="M-4 133Q38 131 65 112T113 93T166 80T224 34" fill="none" stroke="white" stroke-width="3.8" stroke-dasharray="6 194" class="route" style="animation-delay:-0s" stroke-linecap="round"/><circle cx="195" cy="36" r="32" fill="url(#aura)" class="beacon"/></g><rect x=".75" y=".75" width="218.5" height="170.5" rx="19.5" fill="none" stroke="#296093" stroke-width="1.5"/>
+</svg>

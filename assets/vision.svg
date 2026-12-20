@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="220" height="172" viewBox="0 0 220 172" role="img">
+<title>Aircraft inside a detection box</title>
+<style>
+@media (prefers-reduced-motion:no-preference){
+ .route{animation:stream 6s linear infinite}
+ .beacon{animation:pulse 3.5s ease-in-out infinite}
+ @keyframes stream{to{stroke-dashoffset:-200}}
+ @keyframes pulse{0%,100%{opacity:.18}50%{opacity:.55}}
+}
+</style>
+<defs>
+<linearGradient id="ice" x2="0.2" y2="1"><stop stop-color="#e2f8ff"/><stop offset="1" stop-color="#59b1ff"/></linearGradient>
+<linearGradient id="metal" x2="0.25" y2="1"><stop stop-color="#5cbbff"/><stop offset="1" stop-color="#2254bc"/></linearGradient>
+<radialGradient id="aura"><stop stop-color="#b8ff5b" stop-opacity=".54"/><stop offset="1" stop-color="#afff54" stop-opacity="0"/></radialGradient>
+<radialGradient id="sky"><stop stop-color="#1069b9"/><stop offset=".6" stop-color="#0b3562"/><stop offset="1" stop-color="#071020" stop-opacity="0"/></radialGradient>
+<g id="jet">
+<path d="M-30 -9v-11q0-4 4-4h3q4 0 4 4v11Z M30 -9v-11q0-4-4-4h-3q-4 0-4 4v11Z" fill="#8fcafa" stroke="#09284d" stroke-width="1"/>
+<path d="M0 -68Q6 -67 7 -48L8 -20 55 11Q59 14 59 21L8 6 5 39 19 50 19 55 2 50 0 57 -2 50 -19 55 -19 50 -5 39 -8 6 -59 21Q-59 14 -55 11L-8 -20 -7 -48Q-6 -67 0 -68Z" fill="url(#ice)" stroke="#f8fdff" stroke-width="1.2" stroke-linejoin="round"/>
+<path d="M0 -67Q-6 -65 -7 -48L-8 -20 -55 11Q-59 14 -59 21L-6 1 -2 38 0 50Z" fill="#f8fdff"/>
+<path d="M8 -18L55 12 10 -8 7 6Z" fill="#fff"/>
+<path d="M-5 -49Q0 -54 5 -49L5 -45Q0 -49 -5 -45Z" fill="#183b61"/>
+<path d="M-55 11l-4 4v6l5-2ZM55 11l4 4v6l-5-2Z" fill="#c1ff62"/>
+</g>
+</defs>
+<defs>
+<linearGradient id="base" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#0b203c"/><stop offset="1" stop-color="#050d1b"/></linearGradient>
+<clipPath id="tile"><rect width="220" height="172" rx="20"/></clipPath>
+<pattern id="lines" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" stroke="#94cfff" fill="none" stroke-opacity=".16"/></pattern></defs>
+<g clip-path="url(#tile)"><rect width="220" height="172" fill="url(#base)"/>
+<ellipse cx="112" cy="90" rx="133" ry="101" fill="url(#sky)" opacity=".55"/>
+<rect width="220" height="172" fill="url(#lines)"/><circle cx="110" cy="86" r="36" fill="none" stroke="#7ecaff" stroke-opacity=".27" stroke-width="1.4"/><circle cx="110" cy="86" r="65" fill="none" stroke="#7ecaff" stroke-opacity=".27" stroke-width="1.4"/><circle cx="110" cy="86" r="94" fill="none" stroke="#7ecaff" stroke-opacity=".27" stroke-width="1.4"/><path d="M0 86H220M110 0V172" fill="none" stroke="#9edeff" stroke-width="1.4" stroke-dasharray="4 6" opacity=".45"/><g transform="translate(111 86) rotate(37) scale(1.06)"><use xlink:href="#jet"/></g><path d="M69 26H48V47 M151 26H172V47M69 146H48V125M151 146H172V125" fill="none" stroke="#c1ff62" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M33 95H187" fill="none" stroke="#c1ff62" stroke-width="2" opacity=".7"/><rect x="35" y="78" width="150" height="16" fill="#c1ff62" opacity=".11" class="beacon"/></g><rect x=".75" y=".75" width="218.5" height="170.5" rx="19.5" fill="none" stroke="#296093" stroke-width="1.5"/>
+</svg>

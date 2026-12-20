@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="220" height="172" viewBox="0 0 220 172" role="img">
+<title>Transfers between two ledger shards</title>
+<style>
+@media (prefers-reduced-motion:no-preference){
+ .route{animation:stream 6s linear infinite}
+ .beacon{animation:pulse 3.5s ease-in-out infinite}
+ @keyframes stream{to{stroke-dashoffset:-200}}
+ @keyframes pulse{0%,100%{opacity:.18}50%{opacity:.55}}
+}
+</style>
+<defs>
+<linearGradient id="ice" x2="0.2" y2="1"><stop stop-color="#e2f8ff"/><stop offset="1" stop-color="#59b1ff"/></linearGradient>
+<linearGradient id="metal" x2="0.25" y2="1"><stop stop-color="#5cbbff"/><stop offset="1" stop-color="#2254bc"/></linearGradient>
+<radialGradient id="aura"><stop stop-color="#b8ff5b" stop-opacity=".54"/><stop offset="1" stop-color="#afff54" stop-opacity="0"/></radialGradient>
+<radialGradient id="sky"><stop stop-color="#1069b9"/><stop offset=".6" stop-color="#0b3562"/><stop offset="1" stop-color="#071020" stop-opacity="0"/></radialGradient>
+</defs>
+<defs>
+<linearGradient id="base" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#0b203c"/><stop offset="1" stop-color="#050d1b"/></linearGradient>
+<clipPath id="tile"><rect width="220" height="172" rx="20"/></clipPath>
+<pattern id="lines" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" stroke="#94cfff" fill="none" stroke-opacity=".16"/></pattern></defs>
+<g clip-path="url(#tile)"><rect width="220" height="172" fill="url(#base)"/>
+<ellipse cx="112" cy="90" rx="133" ry="101" fill="url(#sky)" opacity=".55"/>
+<rect width="220" height="172" fill="url(#lines)"/><g stroke-linejoin="round"><g transform="translate(55 102)"><g transform="translate(0 21)">
+<path d="M-36 -6L0 11 36 -6V6L0 24 -36 6Z" fill="#0c274d" stroke="#4aa8ff" stroke-width="1.6"/>
+<path d="M-36 -6L0 -23 36 -6 0 12Z" fill="url(#metal)" stroke="#94d5ff" stroke-width="1.6"/>
+<path d="M-35 -4L0 13V23L-35 5Z" fill="#234e8e"/>
+<circle cx="26" cy="5" r="2.3" fill="#c1ff62"/><circle cx="18" cy="9" r="2.3" fill="#7ecaff"/></g><g transform="translate(0 0)">
+<path d="M-36 -6L0 11 36 -6V6L0 24 -36 6Z" fill="#0c274d" stroke="#4aa8ff" stroke-width="1.6"/>
+<path d="M-36 -6L0 -23 36 -6 0 12Z" fill="url(#metal)" stroke="#94d5ff" stroke-width="1.6"/>
+<path d="M-35 -4L0 13V23L-35 5Z" fill="#234e8e"/>
+<circle cx="26" cy="5" r="2.3" fill="#c1ff62"/><circle cx="18" cy="9" r="2.3" fill="#7ecaff"/></g><g transform="translate(0 -21)">
+<path d="M-36 -6L0 11 36 -6V6L0 24 -36 6Z" fill="#0c274d" stroke="#4aa8ff" stroke-width="1.6"/>
+<path d="M-36 -6L0 -23 36 -6 0 12Z" fill="url(#metal)" stroke="#94d5ff" stroke-width="1.6"/>
+<path d="M-35 -4L0 13V23L-35 5Z" fill="#234e8e"/>
+<circle cx="26" cy="5" r="2.3" fill="#c1ff62"/><circle cx="18" cy="9" r="2.3" fill="#7ecaff"/></g></g><g transform="translate(165 72)"><g transform="translate(0 21)">
+<path d="M-36 -6L0 11 36 -6V6L0 24 -36 6Z" fill="#0c274d" stroke="#4aa8ff" stroke-width="1.6"/>
+<path d="M-36 -6L0 -23 36 -6 0 12Z" fill="url(#metal)" stroke="#94d5ff" stroke-width="1.6"/>
+<path d="M-35 -4L0 13V23L-35 5Z" fill="#234e8e"/>
+<circle cx="26" cy="5" r="2.3" fill="#c1ff62"/><circle cx="18" cy="9" r="2.3" fill="#7ecaff"/></g><g transform="translate(0 0)">
+<path d="M-36 -6L0 11 36 -6V6L0 24 -36 6Z" fill="#0c274d" stroke="#4aa8ff" stroke-width="1.6"/>
+<path d="M-36 -6L0 -23 36 -6 0 12Z" fill="url(#metal)" stroke="#94d5ff" stroke-width="1.6"/>
+<path d="M-35 -4L0 13V23L-35 5Z" fill="#234e8e"/>
+<circle cx="26" cy="5" r="2.3" fill="#c1ff62"/><circle cx="18" cy="9" r="2.3" fill="#7ecaff"/></g><g transform="translate(0 -21)">
+<path d="M-36 -6L0 11 36 -6V6L0 24 -36 6Z" fill="#0c274d" stroke="#4aa8ff" stroke-width="1.6"/>
+<path d="M-36 -6L0 -23 36 -6 0 12Z" fill="url(#metal)" stroke="#94d5ff" stroke-width="1.6"/>
+<path d="M-35 -4L0 13V23L-35 5Z" fill="#234e8e"/>
+<circle cx="26" cy="5" r="2.3" fill="#c1ff62"/><circle cx="18" cy="9" r="2.3" fill="#7ecaff"/></g></g><path d="M55 45V36Q55 25 65 25H115M105 15L115 25 105 35M165 127V136Q165 147 155 147H105M115 137L105 147 115 157" fill="none" stroke="#c1ff62" stroke-width="4" stroke-linecap="round"/><circle cx="110" cy="85" r="29" fill="url(#aura)" /><circle cx="110" cy="85" r="17" fill="#c1ff62" /><path d="M102 85L108 91 119 79" fill="none" stroke="#070e19" stroke-width="4" stroke-linecap="round"/></g></g><rect x=".75" y=".75" width="218.5" height="170.5" rx="19.5" fill="none" stroke="#296093" stroke-width="1.5"/>
+</svg>
