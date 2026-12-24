@@ -1,10 +1,9 @@
 <img src="./systems.svg" width="100%" alt="Akhil Bisht — Backend systems and computer vision">
 
 <p align="center">
-  <a href="https://github.com/AkhilBisht-oops/AkhilBisht-oops/blob/main/Akhil.pdf">Résumé</a> &nbsp; / &nbsp;
-  <a href="https://www.linkedin.com/in/akhil-bisht-834777188/">LinkedIn</a> &nbsp; / &nbsp;
-  <a href="mailto:bishtakhil303@gmail.com">Email</a> &nbsp; / &nbsp;
-  <a href="https://github.com/AkhilBisht-oops?tab=repositories">Repositories</a>
+  <a href="https://github.com/AkhilBisht-oops/AkhilBisht-oops#selected-projects"><img src="./portfolio.svg" width="22%" alt="Portfolio"></a> &nbsp;
+  <a href="https://www.linkedin.com/in/akhil-bisht-834777188/"><img src="./network.svg" width="22%" alt="LinkedIn"></a> &nbsp;
+  <a href="mailto:bishtakhil303@gmail.com"><img src="./talk.svg" width="22%" alt="Let's Talk"></a>
 </p>
 
 I'm **Akhil**, an IT student at **GGSIPU, Delhi** (class of 2027). I build backend services in TypeScript and computer vision pipelines in Python. At **WESEE**, I trained an aircraft detector that reached **95.5% mAP@0.5** and served it through FastAPI.
@@ -25,6 +24,8 @@ One of my favorite tests starts by crashing a worker. A wallet has just received
 <p>The <a href="https://github.com/AkhilBisht-oops/Distributed-wallet-ledger-System-/blob/main/tests/saga.test.ts#L124-L161">test assertions</a> also check that the source wallet has no funds left on hold.</p>
 
 </details>
+
+[Résumé](https://github.com/AkhilBisht-oops/AkhilBisht-oops/blob/main/Akhil.pdf) · [All repositories](https://github.com/AkhilBisht-oops?tab=repositories)
 
 ## Selected projects
 
