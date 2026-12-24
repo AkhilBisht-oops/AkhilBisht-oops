@@ -75,7 +75,7 @@
 <img src="assets/h-signal.svg" width="100%" alt="showing up daily">
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=AkhilBisht-oops&background=eeede8&border=dcdbd5&ring=9cc3df&fire=111111&currStreakLabel=111111&sideLabels=111111&dates=7d7c78&stroke=dcdbd5&currStreakNum=111111&sideNums=111111" alt="github streak" height="160">
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=AkhilBisht-oops&background=d9d8d3&border=c6c5bf&ring=86aecb&fire=111111&currStreakLabel=111111&sideLabels=111111&dates=686763&stroke=c6c5bf&currStreakNum=111111&sideNums=111111" alt="github streak" height="160">
   <br>
   <sub>124th globally in codechef starters 225 ✦</sub>
 </p>
