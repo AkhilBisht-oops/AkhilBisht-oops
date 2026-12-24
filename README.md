@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Akhil Bisht. Branch out. Merge creativeness." width="100%">
+  <img src="assets/banner.svg" alt="Akhil Bisht. Branch out. Merge greatness." width="100%">
 </p>
 
 <p align="center">
