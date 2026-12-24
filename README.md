@@ -47,7 +47,7 @@
       <br><br><sub><a href="https://crypto-trade-simulator.vercel.app/">try it</a> · <a href="https://github.com/AkhilBisht-oops/Crypto-Trade-Simulator">code</a></sub>
     </td>
     <td width="33%" valign="top">
-      <a href="https://route-optimizer-teal.vercel.app/"><img src="assets/Route-Optimizer.svg" alt="Delhi Route Optimizer light preview" width="100%"></a>
+      <a href="https://route-optimizer-teal.vercel.app/"><img src="assets/Route-Optimizer.svg" alt="Delhi Route Optimizer dark preview" width="100%"></a>
       <h4>delhi route optimizer</h4>
       <sub>a trip planner for delhi metro and dtc buses. compare routes, check fares and follow your journey on the map.</sub>
       <br><br><sub><a href="https://route-optimizer-teal.vercel.app/">try it</a> · <a href="https://github.com/AkhilBisht-oops/Route-Optimizer">code</a></sub>
