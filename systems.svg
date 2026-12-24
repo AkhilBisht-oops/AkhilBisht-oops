@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="300" viewBox="0 0 1080 300">
+<title>Akhil Bisht | Backend systems and computer vision</title>
+<rect width="1080" height="300" rx="16" fill="#081321"/>
+<g stroke="#122437"><path d="M470 0v300"/>
+<path d="M495 0v300"/>
+<path d="M520 0v300"/>
+<path d="M545 0v300"/>
+<path d="M570 0v300"/>
+<path d="M595 0v300"/>
+<path d="M620 0v300"/>
+<path d="M645 0v300"/>
+<path d="M670 0v300"/>
+<path d="M695 0v300"/>
+<path d="M720 0v300"/>
+<path d="M745 0v300"/>
+<path d="M770 0v300"/>
+<path d="M795 0v300"/>
+<path d="M820 0v300"/>
+<path d="M845 0v300"/>
+<path d="M870 0v300"/>
+<path d="M895 0v300"/>
+<path d="M920 0v300"/>
+<path d="M945 0v300"/>
+<path d="M970 0v300"/>
+<path d="M995 0v300"/>
+<path d="M1020 0v300"/>
+<path d="M1045 0v300"/>
+<path d="M1070 0v300"/><path d="M470 0h610"/>
+<path d="M470 25h610"/>
+<path d="M470 50h610"/>
+<path d="M470 75h610"/>
+<path d="M470 100h610"/>
+<path d="M470 125h610"/>
+<path d="M470 150h610"/>
+<path d="M470 175h610"/>
+<path d="M470 200h610"/>
+<path d="M470 225h610"/>
+<path d="M470 250h610"/>
+<path d="M470 275h610"/></g>
+<rect width="520" height="300" x="16" fill="#081321"/>
+<g font-family="monospace" font-size="18" fill="#55ebcf"><text x="56" y="66">&gt;_  akhilbisht-oops</text>
+<text x="52" y="165" font-size="86" font-weight="bold" font-family="Arial, sans-serif" fill="#f2f7ff">Akhil Bisht</text>
+<text x="57" y="228" font-size="22" fill="#b1c8e1">Backend systems  /  Computer vision</text></g>
+<g transform="translate(0 0)"><path d="M760 90h-60l-46 -46H565" fill="none" stroke="#315174" stroke-width="2"/><circle cx="565" cy="44" r="4" fill="#517499"/>
+<path d="M760 110h-60l-46 -46H591" fill="none" stroke="#39bcae" stroke-width="2"/><circle cx="591" cy="64" r="4" fill="#66f5d6"/>
+<path d="M760 130h-60l-46 -46H617" fill="none" stroke="#315174" stroke-width="2"/><circle cx="617" cy="84" r="4" fill="#517499"/>
+<path d="M760 150h-60l-46 0H565" fill="none" stroke="#315174" stroke-width="2"/><circle cx="565" cy="150" r="4" fill="#517499"/>
+<path d="M760 170h-60l-46 46H591" fill="none" stroke="#315174" stroke-width="2"/><circle cx="591" cy="216" r="4" fill="#517499"/>
+<path d="M760 190h-60l-46 46H617" fill="none" stroke="#39bcae" stroke-width="2"/><circle cx="617" cy="236" r="4" fill="#66f5d6"/>
+<path d="M760 210h-60l-46 46H565" fill="none" stroke="#315174" stroke-width="2"/><circle cx="565" cy="256" r="4" fill="#517499"/></g>
+<g transform="translate(1640 0) scale(-1 1)"><path d="M760 90h-60l-46 -46H565" fill="none" stroke="#315174" stroke-width="2"/><circle cx="565" cy="44" r="4" fill="#517499"/>
+<path d="M760 110h-60l-46 -46H591" fill="none" stroke="#39bcae" stroke-width="2"/><circle cx="591" cy="64" r="4" fill="#66f5d6"/>
+<path d="M760 130h-60l-46 -46H617" fill="none" stroke="#315174" stroke-width="2"/><circle cx="617" cy="84" r="4" fill="#517499"/>
+<path d="M760 150h-60l-46 0H565" fill="none" stroke="#315174" stroke-width="2"/><circle cx="565" cy="150" r="4" fill="#517499"/>
+<path d="M760 170h-60l-46 46H591" fill="none" stroke="#315174" stroke-width="2"/><circle cx="591" cy="216" r="4" fill="#517499"/>
+<path d="M760 190h-60l-46 46H617" fill="none" stroke="#39bcae" stroke-width="2"/><circle cx="617" cy="236" r="4" fill="#66f5d6"/>
+<path d="M760 210h-60l-46 46H565" fill="none" stroke="#315174" stroke-width="2"/><circle cx="565" cy="256" r="4" fill="#517499"/></g>
+<g transform="translate(820 193)" stroke="#538cff" stroke-width="2" stroke-linejoin="round">
+<path d="M-123 0v17L0 80l123-63V0" fill="#0c233c"/>
+<path d="M-123 0L0-63 123 0 0 63Z" fill="#122849"/>
+<path d="M0 63v17M-103 19l25 13M-71 36l5 2" stroke-width="3"/>
+</g>
+<g transform="translate(820 139)" stroke="#41cdd9" stroke-width="2" stroke-linejoin="round">
+<path d="M-123 0v17L0 80l123-63V0" fill="#0c233c"/>
+<path d="M-123 0L0-63 123 0 0 63Z" fill="#103448"/>
+<path d="M0 63v17M-103 19l25 13M-71 36l5 2" stroke-width="3"/>
+</g>
+<g transform="translate(820 85)" stroke="#69ffdb" stroke-width="2" stroke-linejoin="round">
+<path d="M-123 0v17L0 80l123-63V0" fill="#0c233c"/>
+<path d="M-123 0L0-63 123 0 0 63Z" fill="#0d4149"/>
+<path d="M0 63v17M-103 19l25 13M-71 36l5 2" stroke-width="3"/>
+</g>
+<path d="M745 85l75-38 75 38-75 38Z" fill="#145659" stroke="#3caa9b"/>
+<path d="M801 75l-21 10 21 10m38-20 21 10-21 10m-10-26-18 32" fill="none" stroke="#90ffdc" stroke-width="5"/>
+</svg>
