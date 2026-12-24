@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="akhil bisht. backend or vision? both." width="100%">
+  <img src="assets/banner.svg" alt="Akhil Bisht. Branch out. Merge creativeness." width="100%">
 </p>
 
 <p align="center">
@@ -47,16 +47,16 @@
       <br><br><sub><a href="https://crypto-trade-simulator.vercel.app/">try it</a> · <a href="https://github.com/AkhilBisht-oops/Crypto-Trade-Simulator">code</a></sub>
     </td>
     <td width="33%" valign="top">
-      <a href="https://figma-design-jade.vercel.app/"><img src="assets/Figma-Design.svg" alt="elementum live app preview" width="100%"></a>
-      <h4>elementum</h4>
-      <sub>a design studio site i built from a figma layout. the headline animates into place as the page opens.</sub>
-      <br><br><sub><a href="https://figma-design-jade.vercel.app/">try it</a> · <a href="https://github.com/AkhilBisht-oops/Figma-Design">code</a></sub>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://route-optimizer-teal.vercel.app/"><img src="assets/Route-Optimizer.svg" alt="delhi route optimizer live app preview" width="100%"></a>
+      <a href="https://route-optimizer-teal.vercel.app/"><img src="assets/Route-Optimizer.svg" alt="Delhi Route Optimizer light preview" width="100%"></a>
       <h4>delhi route optimizer</h4>
       <sub>a trip planner for delhi metro and dtc buses. compare routes, check fares and follow your journey on the map.</sub>
       <br><br><sub><a href="https://route-optimizer-teal.vercel.app/">try it</a> · <a href="https://github.com/AkhilBisht-oops/Route-Optimizer">code</a></sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://delhi-aqi-delta.vercel.app/"><img src="assets/Delhi-AQI.svg" alt="Delhi AQI live app preview" width="100%"></a>
+      <h4>Delhi AQI</h4>
+      <sub>an air quality dashboard for delhi ncr. compare local pollution levels with the city average and see which areas have the cleanest air.</sub>
+      <br><br><sub><a href="https://delhi-aqi-delta.vercel.app/">try it</a> · <a href="https://github.com/AkhilBisht-oops/Delhi-AQI">code</a></sub>
     </td>
   </tr>
 </table>
