@@ -1,48 +1,87 @@
-<img src="./systems.svg" width="100%" alt="Akhil Bisht — Backend systems and computer vision">
-
 <p align="center">
-  <a href="https://github.com/AkhilBisht-oops/AkhilBisht-oops#selected-projects"><img src="./portfolio.svg" width="22%" alt="Portfolio"></a> &nbsp;
-  <a href="https://www.linkedin.com/in/akhil-bisht-834777188/"><img src="./network.svg" width="22%" alt="LinkedIn"></a> &nbsp;
-  <a href="mailto:bishtakhil303@gmail.com"><img src="./talk.svg" width="22%" alt="Let's Talk"></a>
+  <img src="assets/banner.svg" alt="akhil bisht. backend or vision? both." width="100%">
 </p>
 
-I'm **Akhil**, an IT student at **GGSIPU, Delhi** (class of 2027). I build backend services in TypeScript and computer vision pipelines in Python. At **WESEE**, I trained an aircraft detector that reached **95.5% mAP@0.5** and served it through FastAPI.
+<p align="center">
+  <a href="https://github.com/AkhilBisht-oops/AkhilBisht-oops#selected-projects"><img src="https://img.shields.io/badge/portfolio-111111?style=for-the-badge&logo=googlechrome&logoColor=eeede8" alt="portfolio"></a>
+  <a href="https://www.linkedin.com/in/akhil-bisht-834777188/"><img src="https://img.shields.io/badge/linkedin-111111?style=for-the-badge&logo=linkedin&logoColor=eeede8" alt="linkedin"></a>
+  <a href="mailto:bishtakhil303@gmail.com"><img src="https://img.shields.io/badge/let%27s%20talk-111111?style=for-the-badge&logo=gmail&logoColor=eeede8" alt="let's talk"></a>
+</p>
 
-One of my favorite tests starts by crashing a worker. A wallet has just received ₹12, but the transfer still says `CREDIT_PENDING`. **What happens when the worker tries again?**
+```text
+         .  :  ;  -=+*%#@  cloud.txt              ✦
+     .-~~~-.            .-~~~~-.        ,                .-~~-.
+   (  .  :  )~-.     (  :  =  +  )    *  .   ✦        (  . : )
+    `~~~~~~~~~'       `~~~~~~~~~'                    `~~~~~'
 
-<details>
-<summary><strong>Trace the retry across two PostgreSQL shards</strong></summary>
+  akhil@ggsipu:~$ whoami
+  > it undergrad at ggsipu, delhi (class of 2027).
+  > i build backend services in typescript and computer vision
+    pipelines in python.
+  > at wesee, i trained an aircraft detector that reached
+    95.5% mAP@0.5 and served predictions through fastapi.
 
-<p>The coordinator retries the same transfer. The destination shard already has a record of the credit, so the coordinator can finish the transfer without paying twice.</p>
+  akhil@ggsipu:~$ ls ./work
+  distributed-systems/   full-stack/   computer-vision/   ml/
+```
+
+<p align="center">
+  <sub>
+    <b>lately</b> · a <a href="https://github.com/AkhilBisht-oops/Distributed-wallet-ledger-System-">double-entry ledger</a> across two postgres shards &nbsp;·&nbsp; <a href="https://github.com/AkhilBisht-oops/tomato-live-dispatch">live delivery dispatch</a>
+    <br>
+    <b>now</b> · testing what happens when a worker crashes halfway through a transfer · <a href="https://github.com/AkhilBisht-oops/AkhilBisht-oops/blob/main/Akhil.pdf">résumé</a>
+    <br>
+    <b>for fun</b> · 700+ problems across <a href="https://leetcode.com/u/AkhilBisht/">leetcode</a>, <a href="https://www.codechef.com/users/akhilbeast">codechef</a> and <a href="https://codeforces.com/profile/akhil_bisht">codeforces</a>
+  </sub>
+</p>
+
+<a name="selected-projects"></a>
+<img src="assets/h-built.svg" width="100%" alt="things i've made">
 
 <table>
-<tr><th>State</th><th>Source wallet</th><th>Destination wallet</th></tr>
-<tr><td>Before transfer</td><td>₹50</td><td>₹0</td></tr>
-<tr><td>After recovery</td><td>₹38</td><td>₹12</td></tr>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://crypto-trade-simulator.vercel.app/"><img src="assets/Crypto-Trade-Simulator.svg" alt="cryptosim live app preview" width="100%"></a>
+      <h4>cryptosim</h4>
+      <sub>a paper trading app with live crypto prices. build a watchlist, place virtual trades and see how your portfolio stacks up on the leaderboard.</sub>
+      <br><br><sub><a href="https://crypto-trade-simulator.vercel.app/">try it</a> · <a href="https://github.com/AkhilBisht-oops/Crypto-Trade-Simulator">code</a></sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://figma-design-jade.vercel.app/"><img src="assets/Figma-Design.svg" alt="elementum live app preview" width="100%"></a>
+      <h4>elementum</h4>
+      <sub>a design studio site i built from a figma layout. the headline animates into place as the page opens.</sub>
+      <br><br><sub><a href="https://figma-design-jade.vercel.app/">try it</a> · <a href="https://github.com/AkhilBisht-oops/Figma-Design">code</a></sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://route-optimizer-teal.vercel.app/"><img src="assets/Route-Optimizer.svg" alt="delhi route optimizer live app preview" width="100%"></a>
+      <h4>delhi route optimizer</h4>
+      <sub>a trip planner for delhi metro and dtc buses. compare routes, check fares and follow your journey on the map.</sub>
+      <br><br><sub><a href="https://route-optimizer-teal.vercel.app/">try it</a> · <a href="https://github.com/AkhilBisht-oops/Route-Optimizer">code</a></sub>
+    </td>
+  </tr>
 </table>
 
-<p>The <a href="https://github.com/AkhilBisht-oops/Distributed-wallet-ledger-System-/blob/main/tests/saga.test.ts#L124-L161">test assertions</a> also check that the source wallet has no funds left on hold.</p>
+<p align="center"><sub>+ my <a href="https://github.com/AkhilBisht-oops/Aircraft-Detection-Analysis-">aircraft recognition pipeline</a> and <a href="https://github.com/AkhilBisht-oops?tab=repositories">more projects</a> ✦</sub></p>
 
-</details>
+<img src="assets/h-stack.svg" width="100%" alt="my toolbox">
 
-[Résumé](https://github.com/AkhilBisht-oops/AkhilBisht-oops/blob/main/Akhil.pdf) · [All repositories](https://github.com/AkhilBisht-oops?tab=repositories)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,js,ts,react,nodejs,fastapi,postgres,redis,docker,git,figma,pytorch,sklearn,github&theme=dark&perline=14" alt="python, javascript, typescript, react, node.js, fastapi, postgresql, redis, docker, git, figma, pytorch, scikit-learn, github">
+</p>
+<p align="center">
+  <sub><code>websockets</code> <code>postgis</code> <code>redis streams</code> <code>yolo</code> <code>segment anything</code></sub>
+</p>
 
-## Selected projects
+<img src="assets/h-signal.svg" width="100%" alt="showing up daily">
 
-| Project | What I built and tested |
-| :--- | :--- |
-| [**Distributed wallet**](https://github.com/AkhilBisht-oops/Distributed-wallet-ledger-System-) | A double-entry ledger that moves money between PostgreSQL shards. After a load test, [all 93 wallet balances reconciled](https://github.com/AkhilBisht-oops/Distributed-wallet-ledger-System-#benchmark-results). |
-| [**Tomato Live Dispatch**](https://github.com/AkhilBisht-oops/tomato-live-dispatch) | A FastAPI service that reserves a nearby rider’s delivery slot for 30 seconds. The simulator fills all 200 slots across 100 riders before pickup. |
-| [**Trading simulator**](https://github.com/AkhilBisht-oops/Crypto-Trade-Simulator) | A [paper trading app](https://crypto-trade-simulator.vercel.app/) with live prices. In a [30-second WebSocket test](https://github.com/AkhilBisht-oops/Crypto-Trade-Simulator/blob/main/server/benchmark/results/01_websocket.json), 1,000 clients received 31,000 updates with zero disconnects. |
-| [**Aircraft recognition**](https://github.com/AkhilBisht-oops/Aircraft-Detection-Analysis-) | YOLO locates the aircraft, SAM isolates it, and two classifiers identify the airline and aircraft type. The [10-run benchmark](https://github.com/AkhilBisht-oops/Aircraft-Detection-Analysis-/blob/main/TEST_RESULTS.md) averaged 2.11 seconds per image on an RTX 4050. |
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=AkhilBisht-oops&background=eeede8&border=dcdbd5&ring=9cc3df&fire=111111&currStreakLabel=111111&sideLabels=111111&dates=7d7c78&stroke=dcdbd5&currStreakNum=111111&sideNums=111111" alt="github streak" height="160">
+  <br>
+  <sub>124th globally in codechef starters 225 ✦</sub>
+</p>
 
-## Toolbox
+<p align="center">
+  <a href="mailto:bishtakhil303@gmail.com"><img src="assets/footer.svg" alt="let's make something." width="100%"></a>
+</p>
 
-**Backend** &nbsp; `TypeScript` `Python` `FastAPI` `PostgreSQL` `PostGIS` `Redis Streams` `Docker`  
-**Vision** &nbsp; `PyTorch` `YOLO` `Segment Anything` `CUDA`
-
-## Competitive programming
-
-I've solved **700+ problems** across [LeetCode](https://leetcode.com/u/AkhilBisht/), [CodeChef](https://www.codechef.com/users/akhilbeast) and [Codeforces](https://codeforces.com/profile/akhil_bisht). I placed **124th globally** in CodeChef Starters 225.
-
-<img width="100%" src="./contribution-graph.svg" alt="Recent GitHub contributions">
+<!-- Layout and SVG artwork adapted from https://github.com/radhikakundnani/radhikakundnani -->
