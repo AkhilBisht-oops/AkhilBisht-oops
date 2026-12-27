@@ -1,41 +1,42 @@
-<img src="https://raw.githubusercontent.com/AkhilBisht-oops/AkhilBisht-oops/main/assets/delhi-routes.svg" width="100%" alt="Akhil Bisht · Backend engineering and computer vision · New Delhi, India">
+# Hi there, I'm Akhil Bisht 👋
 
-<p align="center">
-  <a href="https://github.com/AkhilBisht-oops/AkhilBisht-oops/blob/main/Akhil.pdf"><strong>Résumé</strong></a> &nbsp; · &nbsp;
-  <a href="https://www.linkedin.com/in/akhil-bisht-834777188/"><strong>LinkedIn</strong></a> &nbsp; · &nbsp;
-  <a href="mailto:bishtakhil303@gmail.com"><strong>Email</strong></a>
-</p>
+<img align="right" width="104" alt="GitHub" src="https://github.githubassets.com/images/modules/logos_page/Octocat.png">
 
-I’m Akhil, a final-year IT student at **GGSIPU** (Class of 2027). I build backend services in TypeScript and Python. During my internship at **WeSee**, I trained an aircraft detector and served its predictions through FastAPI.
+### I'm an Information Technology student at GGSIPU
 
-One question I keep coming back to in my backend work is **what happens if a request succeeds, but the response never reaches the client?** My wallet project is where I test questions like that.
+- 💻 I build backend services with TypeScript and Python.
+- 🛠️ I'm working on a [distributed wallet](https://github.com/AkhilBisht-oops/Distributed-wallet-ledger-System-) and a [live delivery system](https://github.com/AkhilBisht-oops/tomato-live-dispatch).
+- ✈️ At WeSee, I trained a model to [recognize aircraft](https://github.com/AkhilBisht-oops/Aircraft-Detection-Analysis-) in photos.
+- 🎸 Outside of coding, I'm learning to play Bollywood songs on guitar.
 
-## Selected projects
+---
 
-### [Distributed wallet & double-entry ledger](https://github.com/AkhilBisht-oops/Distributed-wallet-ledger-System-)
+### On my playlist 🎧
 
-I built a wallet API that moves money between two PostgreSQL shards. An idempotency key lets a client retry a transfer without paying twice. I also wrote recovery tests for transfers interrupted halfway through.
+[![Fake Plastic Trees by Radiohead — Listen on Spotify](https://raw.githubusercontent.com/AkhilBisht-oops/AkhilBisht-oops/main/assets/spotify-pick.svg)](https://open.spotify.com/track/045sp2JToyTaaKyXkGejPy)
 
-`TypeScript` · `Fastify` · `PostgreSQL` · `Redis Streams` · `Vitest`
+---
 
-### [Tomato Live Dispatch](https://github.com/AkhilBisht-oops/tomato-live-dispatch)
+### Connect with me
 
-I used PostGIS to find nearby riders and a persistent job queue to manage delivery offers. Customers can follow a rider’s location from pickup to delivery.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/akhil-bisht-834777188/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:bishtakhil303@gmail.com)
+[![Résumé](https://img.shields.io/badge/Résumé-30363D?style=flat-square&logo=readme&logoColor=white)](https://github.com/AkhilBisht-oops/AkhilBisht-oops/blob/main/Akhil.pdf)
 
-`Python` · `FastAPI` · `PostGIS`
+---
 
-### [Aircraft detection & classification](https://github.com/AkhilBisht-oops/Aircraft-Detection-Analysis-)
+### Languages and tools 🛠️
 
-I combined YOLO and Segment Anything to isolate an aircraft from its background. Two classifiers then predict the airline and aircraft type independently. The dashboard shows both confidence scores and lets users revisit earlier predictions.
-
-`Python` · `YOLO` · `Segment Anything` · `FastAPI` · `React`
-
-## More projects
-
-- [Delhi Route Optimizer](https://github.com/AkhilBisht-oops/Route-Optimizer) — Compare Delhi Metro and DTC bus routes by fare and travel time.
-- [Crypto Trade Simulator](https://github.com/AkhilBisht-oops/Crypto-Trade-Simulator) — Practice trading with virtual funds and live market prices.
-- [Delhi AQI](https://github.com/AkhilBisht-oops/Delhi-AQI) — Compare air quality across Delhi NCR neighbourhoods.
-
-## Competitive programming
-
-I’ve solved **700+ problems** across [LeetCode](https://leetcode.com/u/AkhilBisht/), [CodeChef](https://www.codechef.com/users/akhilbeast) and [Codeforces](https://codeforces.com/profile/akhil_bisht). I placed **124th globally** in CodeChef Starters 225.
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-43853D?style=flat-square&logo=nodedotjs&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
