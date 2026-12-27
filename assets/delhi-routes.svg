@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="272" viewBox="0 0 1120 272" role="img" aria-labelledby="title">
+<title id="title">Akhil Bisht — Backend engineering and computer vision, New Delhi</title>
+<defs>
+<pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#334558"/></pattern>
+<clipPath id="frame"><rect width="1120" height="272" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="1120" height="272" fill="#0b1929"/>
+<rect x="600" width="520" height="272" fill="url(#grid)"/>
+<g fill="none" stroke-width="8" stroke-linejoin="round">
+<path stroke="#849aff" d="M780 -12V64L920 204H1140"/>
+<path stroke="#51e2bf" d="M628 290L784 134H929L1080 -17"/>
+<path stroke="#ffac65" d="M966 290V174L898 106V-8"/>
+</g>
+<g fill="#0b1929" stroke="#eef7ff" stroke-width="4">
+<circle cx="696" cy="222" r="6"/>
+<circle cx="752" cy="166" r="6"/>
+<circle cx="780" cy="45" r="6"/>
+<circle cx="813" cy="97" r="6"/>
+<circle cx="898" cy="55" r="6"/>
+<circle cx="988" cy="75" r="6"/>
+<circle cx="1020" cy="204" r="6"/>
+<circle cx="1080" cy="204" r="6"/>
+<circle cx="966" cy="245" r="6"/>
+<circle cx="850" cy="134" r="12"/><circle cx="966" cy="204" r="12"/>
+</g>
+<circle cx="850" cy="134" r="5" fill="#51e2bf"/>
+<g transform="translate(1050 106) rotate(45)" fill="#f2f7fc"><path d="M0 -34Q5 -32 5 -21V-7L32 10V16L5 8L4 23L13 30V34L0 31L-13 34V30L-4 23L-5 8L-32 16V10L-5 -7V-21Q-5 -32 0 -34"/></g>
+<g font-family="DejaVu Sans, sans-serif">
+<circle cx="63" cy="53" r="6" fill="#51e2bf"/>
+<text x="83" y="60" fill="#86ecd5" font-family="monospace" font-size="19" letter-spacing="3">NEW DELHI, INDIA</text>
+<text x="49" y="161" fill="#f4f7fb" font-size="92" font-weight="bold" letter-spacing="-4">Akhil Bisht</text>
+<text x="55" y="219" fill="#cadbea" font-size="27">Backend engineering &amp; computer vision</text>
+</g></g></svg>
