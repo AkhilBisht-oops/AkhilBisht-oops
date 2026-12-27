@@ -19,6 +19,7 @@
 
 ### Connect with me
 
+[![X — @crawzyy_beast](https://img.shields.io/badge/crawzyy__beast-101010?style=flat-square&logo=x&logoColor=white)](https://x.com/crawzyy_beast)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/akhil-bisht-834777188/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:bishtakhil303@gmail.com)
 [![Résumé](https://img.shields.io/badge/Résumé-30363D?style=flat-square&logo=readme&logoColor=white)](https://github.com/AkhilBisht-oops/AkhilBisht-oops/blob/main/Akhil.pdf)
