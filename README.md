@@ -34,17 +34,6 @@
 
 ### Languages and Tools 🛠️
 
-<img height="20" alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178c6?style=flat-square&amp;logo=typescript&amp;logoColor=white"><br>
-<img height="20" alt="JavaScript" src="https://img.shields.io/badge/JavaScript-f7df1e?style=flat-square&amp;logo=javascript&amp;logoColor=222222"><br>
-<img height="20" alt="Python" src="https://img.shields.io/badge/Python-3776ab?style=flat-square&amp;logo=python&amp;logoColor=white"><br>
-<img height="20" alt="React" src="https://img.shields.io/badge/React-20232a?style=flat-square&amp;logo=react&amp;logoColor=61dafb"><br>
-<img height="20" alt="Node.js" src="https://img.shields.io/badge/Node.js-43853d?style=flat-square&amp;logo=nodedotjs&amp;logoColor=white"><br>
-<img height="20" alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&amp;logo=fastapi&amp;logoColor=white"><br>
-<img height="20" alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169e1?style=flat-square&amp;logo=postgresql&amp;logoColor=white"><br>
-<img height="20" alt="Redis" src="https://img.shields.io/badge/Redis-c9322b?style=flat-square&amp;logo=redis&amp;logoColor=white"><br>
-<img height="20" alt="MongoDB" src="https://img.shields.io/badge/MongoDB-16754a?style=flat-square&amp;logo=mongodb&amp;logoColor=white"><br>
-<img height="20" alt="PyTorch" src="https://img.shields.io/badge/PyTorch-cc4124?style=flat-square&amp;logo=pytorch&amp;logoColor=white"><br>
-<img height="20" alt="Docker" src="https://img.shields.io/badge/Docker-1669bb?style=flat-square&amp;logo=docker&amp;logoColor=white"><br>
-<img height="20" alt="Git" src="https://img.shields.io/badge/Git-d34020?style=flat-square&amp;logo=git&amp;logoColor=white">
+<img width="10%" alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178c6?style=flat-square&amp;logo=typescript&amp;logoColor=white"><img width="10%" alt="JavaScript" src="https://img.shields.io/badge/JavaScript-f7df1e?style=flat-square&amp;logo=javascript&amp;logoColor=222222"><img width="8%" alt="Python" src="https://img.shields.io/badge/Python-3776ab?style=flat-square&amp;logo=python&amp;logoColor=white"><img width="7%" alt="React" src="https://img.shields.io/badge/React-20232a?style=flat-square&amp;logo=react&amp;logoColor=61dafb"><img width="8%" alt="Node.js" src="https://img.shields.io/badge/Node.js-43853d?style=flat-square&amp;logo=nodedotjs&amp;logoColor=white"><img width="8%" alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&amp;logo=fastapi&amp;logoColor=white"><img width="11%" alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169e1?style=flat-square&amp;logo=postgresql&amp;logoColor=white"><img width="7%" alt="Redis" src="https://img.shields.io/badge/Redis-c9322b?style=flat-square&amp;logo=redis&amp;logoColor=white"><img width="10%" alt="MongoDB" src="https://img.shields.io/badge/MongoDB-16754a?style=flat-square&amp;logo=mongodb&amp;logoColor=white"><img width="9%" alt="PyTorch" src="https://img.shields.io/badge/PyTorch-cc4124?style=flat-square&amp;logo=pytorch&amp;logoColor=white"><img width="7%" alt="Docker" src="https://img.shields.io/badge/Docker-1669bb?style=flat-square&amp;logo=docker&amp;logoColor=white"><img width="5%" alt="Git" src="https://img.shields.io/badge/Git-d34020?style=flat-square&amp;logo=git&amp;logoColor=white">
 
 ---
