@@ -24,11 +24,9 @@
 
 ### Contact with me 📝
 
-<a href="https://github.com/AkhilBisht-oops/AkhilBisht-oops/blob/main/Akhil.pdf"><img width="29" height="29" src="https://raw.githubusercontent.com/AkhilBisht-oops/AkhilBisht-oops/main/assets/contact-globe.svg" alt="Résumé"></a> &nbsp;
 <a href="https://www.linkedin.com/in/akhil-bisht-834777188/"><img width="29" height="29" src="https://raw.githubusercontent.com/AkhilBisht-oops/AkhilBisht-oops/main/assets/contact-linkedin.svg" alt="LinkedIn"></a> &nbsp;
-<img width="29" height="29" src="https://raw.githubusercontent.com/AkhilBisht-oops/AkhilBisht-oops/main/assets/contact-instagram.svg" alt="Instagram"> &nbsp;
-<a href="https://open.spotify.com/track/045sp2JToyTaaKyXkGejPy"><img width="29" height="29" src="https://raw.githubusercontent.com/AkhilBisht-oops/AkhilBisht-oops/main/assets/contact-spotify.svg" alt="Spotify"></a> &nbsp;
-<a href="https://x.com/crawzyy_beast"><img width="29" height="29" src="https://raw.githubusercontent.com/AkhilBisht-oops/AkhilBisht-oops/main/assets/contact-x.svg" alt="X"></a>
+<a href="https://x.com/crawzyy_beast"><img width="29" height="29" src="https://raw.githubusercontent.com/AkhilBisht-oops/AkhilBisht-oops/main/assets/contact-x.svg" alt="X"></a> &nbsp;
+<a href="mailto:bishtakhil303@gmail.com"><img width="29" height="29" src="https://raw.githubusercontent.com/AkhilBisht-oops/AkhilBisht-oops/main/assets/contact-email.svg" alt="Email"></a>
 
 ---
 
