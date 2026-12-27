@@ -34,27 +34,17 @@
 
 ### Languages and Tools 🛠️
 
-<img height="18" alt="Java" src="https://img.shields.io/badge/Java-6d503c?style=flat-square&amp;logo=openjdk&amp;logoColor=white">
-<img height="18" alt="C" src="https://img.shields.io/badge/C-a8b9cc?style=flat-square&amp;logo=c&amp;logoColor=white">
-<img height="18" alt="Python" src="https://img.shields.io/badge/Python-3776ab?style=flat-square&amp;logo=python&amp;logoColor=white">
-<img height="18" alt="JavaScript" src="https://img.shields.io/badge/JavaScript-f7df1e?style=flat-square&amp;logo=javascript&amp;logoColor=222222">
-<img height="18" alt="React" src="https://img.shields.io/badge/React-61dafb?style=flat-square&amp;logo=react&amp;logoColor=222222">
-<img height="18" alt="HTML5" src="https://img.shields.io/badge/HTML5-e34f26?style=flat-square&amp;logo=html5&amp;logoColor=white">
-<img height="18" alt="CSS3" src="https://img.shields.io/badge/CSS3-1572b6?style=flat-square&amp;logo=css&amp;logoColor=white">
-<img height="18" alt="Sass" src="https://img.shields.io/badge/Sass-cc6699?style=flat-square&amp;logo=sass&amp;logoColor=white">
-<img height="18" alt="Bootstrap" src="https://img.shields.io/badge/Bootstrap-7952b3?style=flat-square&amp;logo=bootstrap&amp;logoColor=white">
-<img height="18" alt="Markdown" src="https://img.shields.io/badge/Markdown-111111?style=flat-square&amp;logo=markdown&amp;logoColor=white">
-<img height="18" alt="NodeJs" src="https://img.shields.io/badge/NodeJs-43853d?style=flat-square&amp;logo=nodedotjs&amp;logoColor=white">
-<img height="18" alt="npm" src="https://img.shields.io/badge/npm-cb3837?style=flat-square&amp;logo=npm&amp;logoColor=white">
-<br>
-<img height="18" alt="Firebase" src="https://img.shields.io/badge/Firebase-ffca28?style=flat-square&amp;logo=firebase&amp;logoColor=222222">
-<img height="18" alt="Sql Server" src="https://img.shields.io/badge/Sql%20Server-cc2927?style=flat-square&amp;logo=database&amp;logoColor=white">
-<img height="18" alt="Git" src="https://img.shields.io/badge/Git-f05032?style=flat-square&amp;logo=git&amp;logoColor=white">
-<img height="18" alt="GitLab" src="https://img.shields.io/badge/GitLab-fc6d26?style=flat-square&amp;logo=gitlab&amp;logoColor=white">
-<img height="18" alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=flat-square&amp;logo=github&amp;logoColor=white">
-<img height="18" alt="VS Code" src="https://img.shields.io/badge/VS%20Code-007acc?style=flat-square&amp;logo=vscode&amp;logoColor=white">
-<img height="18" alt="Eclipse" src="https://img.shields.io/badge/Eclipse-2c2255?style=flat-square&amp;logo=eclipseide&amp;logoColor=white">
-<img height="18" alt="Powershell" src="https://img.shields.io/badge/Powershell-5391fe?style=flat-square&amp;logo=powershell&amp;logoColor=white">
-<img height="18" alt="Windows" src="https://img.shields.io/badge/Windows-00a4ef?style=flat-square&amp;logo=windows&amp;logoColor=white">
+<img height="20" alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178c6?style=flat-square&amp;logo=typescript&amp;logoColor=white"><br>
+<img height="20" alt="JavaScript" src="https://img.shields.io/badge/JavaScript-f7df1e?style=flat-square&amp;logo=javascript&amp;logoColor=222222"><br>
+<img height="20" alt="Python" src="https://img.shields.io/badge/Python-3776ab?style=flat-square&amp;logo=python&amp;logoColor=white"><br>
+<img height="20" alt="React" src="https://img.shields.io/badge/React-20232a?style=flat-square&amp;logo=react&amp;logoColor=61dafb"><br>
+<img height="20" alt="Node.js" src="https://img.shields.io/badge/Node.js-43853d?style=flat-square&amp;logo=nodedotjs&amp;logoColor=white"><br>
+<img height="20" alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&amp;logo=fastapi&amp;logoColor=white"><br>
+<img height="20" alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169e1?style=flat-square&amp;logo=postgresql&amp;logoColor=white"><br>
+<img height="20" alt="Redis" src="https://img.shields.io/badge/Redis-c9322b?style=flat-square&amp;logo=redis&amp;logoColor=white"><br>
+<img height="20" alt="MongoDB" src="https://img.shields.io/badge/MongoDB-16754a?style=flat-square&amp;logo=mongodb&amp;logoColor=white"><br>
+<img height="20" alt="PyTorch" src="https://img.shields.io/badge/PyTorch-cc4124?style=flat-square&amp;logo=pytorch&amp;logoColor=white"><br>
+<img height="20" alt="Docker" src="https://img.shields.io/badge/Docker-1669bb?style=flat-square&amp;logo=docker&amp;logoColor=white"><br>
+<img height="20" alt="Git" src="https://img.shields.io/badge/Git-d34020?style=flat-square&amp;logo=git&amp;logoColor=white">
 
 ---
