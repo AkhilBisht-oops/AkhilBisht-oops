@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="124" viewBox="0 0 760 124" role="img" aria-labelledby="title">
+<title id="title">Fake Plastic Trees by Radiohead — Open in Spotify</title>
+<style>
+.main{fill:#1f2328}.muted{fill:#59636e}.green{fill:#12843e}
+@media(prefers-color-scheme:dark){.main{fill:#f0f6fc}.muted{fill:#a8b3bd}.green{fill:#1ed760}}
+</style>
+<rect x="4" y="6" width="112" height="112" rx="8" fill="#b8e6d2"/>
+<circle cx="60" cy="62" r="48" fill="#162322"/>
+<g fill="none" stroke="#425855"><circle cx="60" cy="62" r="43"/><circle cx="60" cy="62" r="38"/><circle cx="60" cy="62" r="33"/><circle cx="60" cy="62" r="28"/></g>
+<circle cx="60" cy="62" r="19" fill="#1ed760"/><path d="M55 52v20l16-10z" fill="#10261d"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="144" y="42" font-size="29" font-weight="600" class="main">Fake Plastic Trees</text>
+<text x="145" y="72" font-size="23" class="muted">Radiohead</text>
+<path d="M146 101v-4 M151 101v-16 M156 101v-18 M161 101v-8 M166 101v-12 M171 101v-16 M176 101v-10 M181 101v-7 M186 101v-12 M191 101v-9 M196 101v-4 M201 101v-7 M206 101v-5 M211 101v-4 M216 101v-5 M221 101v-8 M226 101v-7 M231 101v-7 M236 101v-13 M241 101v-12 M246 101v-5 M251 101v-15 M256 101v-16 M261 101v-7 M266 101v-14 M271 101v-19 M276 101v-11 M281 101v-10 M286 101v-18 M291 101v-14 M296 101v-6 M301 101v-14 M306 101v-13 M311 101v-6 M316 101v-9 M321 101v-10 M326 101v-6 M331 101v-5 M336 101v-5 M341 101v-5 M346 101v-5 M351 101v-8 M356 101v-10 M361 101v-5 M366 101v-11 M371 101v-15 M376 101v-9 M381 101v-11 M386 101v-18 M391 101v-14 M396 101v-7 M401 101v-18 M406 101v-17 M411 101v-5 M416 101v-15 M421 101v-17 M426 101v-9 M431 101v-10 M436 101v-14 M441 101v-9 M446 101v-6 M451 101v-9 M456 101v-7 M461 101v-4 M466 101v-4 M471 101v-6 M476 101v-5" fill="none" stroke="#1db954" stroke-width="3" stroke-linecap="round"/>
+<circle cx="587" cy="62" r="24" fill="#1ed760"/>
+<g fill="none" stroke="#10261d" stroke-linecap="round"><path d="M571 55Q588 49 603 57" stroke-width="4"/><path d="M573 63Q588 58 601 65" stroke-width="3.5"/><path d="M575 70Q587 66 598 72" stroke-width="3"/></g>
+<text x="620" y="73" font-size="33" font-weight="bold" letter-spacing="-1" class="green">Spotify</text>
+</g></svg>
